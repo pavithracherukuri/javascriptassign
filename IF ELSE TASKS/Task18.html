@@ -1,0 +1,23 @@
+<!-- Check if a number is divisible by 2 or 3 but not both -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let a = Number(prompt("enter a number"));
+
+      if (a % 2 == 0 && a % 3 == 0) {
+        console.log(`a=${a} is divisible with both two and three`);
+      } else if (a % 2 == 0 || a % 3 == 0) {
+        console.log(`a=${a} is divisible either with two or three`);
+      } else {
+        console.log(`a=${a} is not divisible by both two or three`);
+      }
+    </script>
+  </body>
+</html>

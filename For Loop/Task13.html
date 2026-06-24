@@ -1,0 +1,42 @@
+<!--  FizzBuzz Variant  
+For numbers 1 to N, print:
+"Fizz" if divisible by 3
+"Buzz" if divisible by 5
+"FizzBuzz" if divisible by both
+The number otherwise.
+-->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+          let n = parseInt(prompt(`Enter any number`));
+
+       for(i=1;i<=n;i++)
+      {
+        if(i%3==0 && i%5==0)
+      {
+          console.log(`${i}=FizzBuzz`);
+      }
+
+        else  if(i%3==0)
+      {
+          console.log(`${i}= Fizz`);
+      }
+      else if(i%5==0)
+      {
+          console.log(`${i}=Buzz`);
+      }
+      else{
+          console.log(i);
+      }
+
+      }
+    </script>
+  </body>
+</html>

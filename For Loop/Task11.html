@@ -1,0 +1,28 @@
+<!-- Sum of Odd Numbers  
+Find the sum of all odd numbers between 1 and N.
+ -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let n = parseInt(prompt(`Enter any number`));
+
+      sum = 0;
+
+      for (let i = 1; i <= n; i++) {
+        if (i % 2 != 0) {
+          sum += i;
+          console.log(i);
+        }
+      }
+
+      console.log(`Sum of even numbers = ${sum}`);
+    </script>
+  </body>
+</html>

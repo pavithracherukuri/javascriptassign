@@ -1,0 +1,31 @@
+<!-- Count occurrences of a digit in a number  
+Task: Given a number and a single digit d, count how many times d appears in the number.
+Example: N = 1223122, d = 2 → 4
+ -->
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    
+    <script>
+
+         let n = Number(prompt("enter a number"));
+          let d = Number(prompt("enter a number to count"));
+      count=0
+      
+      for(n;n>0;n=parseInt(n/10)) {
+        rem=n%10
+        if(rem==d)
+      {
+        count++
+      }
+      }
+      console.log(count);
+    </script>
+ </body>
+ </html>

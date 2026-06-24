@@ -1,0 +1,32 @@
+<!-- Check if a number is a palindrome  
+Task: Using numeric operations and loops, determine whether a positive integer reads the same backward. Output true/false.
+Example: N = 1221 → true
+ -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let n = Number(prompt("enter a number"));
+      x=n
+      rev = 0;
+      for (n; n > 0; n = parseInt(n / 10)) {
+        rem = n % 10;
+        rev = rev * 10 + rem;
+      }
+      if(x==rev)
+      {
+          console.log(`palindrome`);
+      }
+      else{
+        console.log(`not palindrome`);
+      }
+      
+    </script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+<!-- Sum of Digits at Even Positions  
+Find the sum of digits at even positions in a number (from right to left).
+ -->
+
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <script>
+
+        let n=Number(prompt("Enter a number"));
+
+        position=0;
+        sum=0;
+        for(;n>0;n=parseInt(n/10))
+        {
+           remainder=n%10;
+           position++;
+           if(position%2==0)
+           {
+             sum+=remainder;
+           }
+
+        }
+        console.log(sum);
+
+    </script>
+    
+ </body>
+ </html>

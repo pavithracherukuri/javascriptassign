@@ -1,0 +1,23 @@
+<!-- 3)sum of all odd numbers in the given array -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      a = [10, 25, 30, 40, 55, 60, 70, 85];
+
+      sum = 0;
+      for (i = 0; i < a.length; i++) {
+        if (a[i] % 2 != 0) {
+          sum = sum + a[i];
+        }
+      }
+      console.log(sum);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+<!-- Use the ternary operator to assign grades based on marks -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+    let a=Number(prompt("enter a number1"));
+
+         a < 0 || a > 100
+    ? console.log("Invalid marks")
+    : a >= 90
+        ? console.log(`a=${a} got A grade`)
+        : a >= 80
+            ? console.log(`a=${a} got B grade`)
+            : a >= 70
+                ? console.log(`a=${a} got C grade`)
+                : a >= 60
+                    ? console.log(`a=${a} got D grade`)
+                    : console.log(`a=${a} got F grade`);
+    </script>
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!-- Use arithmetic and logical operators to verify if (a + b) > (c * d) and print the result. -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let a = Number(prompt("enter a number1"));
+      let b = Number(prompt("enter a number2"));
+      let c = Number(prompt("enter a number3"));
+      let d = Number(prompt("enter a number4"));
+
+      if (a + b > c * d) {
+        console.log(`(a+b) is greater than (c*d)`);
+      } else if (a + b === c * d) {
+        console.log(`(a+b) is equal to (c*d)`);
+      } else {
+        console.log(`(a+b) is less than (c*d)`);
+      }
+    </script>
+  </body>
+</html>

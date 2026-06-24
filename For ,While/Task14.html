@@ -1,0 +1,36 @@
+<!-- Count prime numbers up to N  
+Task: Using nested loops, count how many primes exist between 2 and N inclusive.
+Example: N = 10 → primes are 2,3,5,7 → 4
+ -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let n = Number(prompt("enter a number"));
+
+      for (j = 2; j < n; j++) {
+         prime = true;
+        for (i = 2; i <=parseInt(j / 2); i++) {
+         
+          if (j % i == 0) {
+            prime = false;
+            break;
+          }
+        }
+           if (prime) {
+          console.log(`${j} is prime`);
+        } else {
+          console.log(` ${j} is not prime`);
+        }
+        
+      }
+     
+    </script>
+  </body>
+</html>

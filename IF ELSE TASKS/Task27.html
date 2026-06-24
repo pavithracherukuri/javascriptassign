@@ -1,0 +1,24 @@
+<!-- Write a program to check if a number is multiple of 4 but not of 8. -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <script>
+      let a = Number(prompt("enter a number"));
+
+      if (a % 4 == 0 && a % 8 != 0) {
+        console.log(`a=${a} is  multiple of 4 but not of 8`);
+      } else if (a % 8 == 0) {
+        console.log(`a=${a} is  a multiple of 8`);
+      } else {
+        console.log(`a=${a} is not a multiple of 4`);
+      }
+    </script>
+  </body>
+</html>

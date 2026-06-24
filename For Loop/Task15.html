@@ -1,0 +1,40 @@
+<!-- From 1 to N, print:
+"Small" if number < 10
+"Medium" if number is between 10 and 50
+"Large" if number > 50.
+ -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+         let n = parseInt(prompt(`Enter any number`));
+
+       for(i=1;i<=n;i++)
+      {
+        if(i>=10 && i<=50)
+      {
+          console.log(`${i}=Medium`);
+      }
+
+        else  if(i<10)
+      {
+          console.log(`${i}= small`);
+      }
+      else (i>50)
+      {
+          console.log(`${i}=Large`);
+      }
+
+      }
+    </script>
+</body>
+</html>

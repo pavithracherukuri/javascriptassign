@@ -1,0 +1,23 @@
+<!--Create a program that uses multiple operators to check if a number is within range,
+ even, positive, and divisible by 3 — all in one conditional statement. -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let a = Number(prompt("enter a number"));
+
+      if (a >= 1 && a <= 100 && a % 2 == 0 && a % 3 == 0) {
+        console.log(
+          `a=${a} is within range (1-100) even, positive, and divisible by 3`);
+      } else {
+        console.log(`does not satisify the condition`);
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<!-- Separate sum of even and odd digits  
+Task: For a positive integer, compute two values: sum of even digits and sum of odd digits.
+Example: N = 48275 → even sum 4+8+2 = 14, odd sum 7+5 = 12 -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let n = Number(prompt("Enter a number"));
+
+      let evenSum = 0;
+      let oddSum = 0;
+
+      for (; n > 0; n = parseInt(n / 10)) {
+        let rem = n % 10;
+
+        if (rem % 2 == 0) {
+          evenSum += rem;
+        } else {
+          oddSum += rem;
+        }
+      }
+
+      console.log("Even Sum =", evenSum);
+      console.log("Odd Sum =", oddSum);
+    </script>
+  </body>
+</html>

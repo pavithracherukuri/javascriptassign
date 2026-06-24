@@ -1,0 +1,29 @@
+<!-- Use nested if–else to simulate a traffic light system based on color input (red, yellow, green) -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let a = prompt("enter red,yellow,green");
+
+      if (a === "red") {
+        console.log(`a=${a} indicates stop`);
+      } else {
+        if (a === "yellow") {
+          console.log(`a=${a} indicates wait`);
+        } else {
+          if (a === "green") {
+            console.log(`a=${a} indicates go`);
+          } else {
+            console.log("invalid color");
+          }
+        }
+      }
+    </script>
+  </body>
+</html>

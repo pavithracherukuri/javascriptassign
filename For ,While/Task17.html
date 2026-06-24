@@ -1,0 +1,32 @@
+<!-- Find first N Fibonacci numbers (numeric only)  
+Task: Generate the first N Fibonacci numbers using loops and numeric operations (no arrays required beyond printing sequentially).
+Example: N = 5 → 0, 1, 1, 2, 3
+ -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let n = Number(prompt("Enter number of terms"));
+
+      let a = 0;
+      let b = 1;
+
+      console.log(a);
+      console.log(b);
+
+      for (let i = 3; i <= n; i++) {
+        let c = a + b;
+        console.log(c);
+
+        a = b;
+        b = c;
+      }
+    </script>
+  </body>
+</html>

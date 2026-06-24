@@ -1,0 +1,23 @@
+<!--  Use logical operators to check if a number is prime or composite (without loops, assume small fixed values)-->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let a = Number(prompt("Enter a number"));
+
+      if (a == 2 || a == 3 || a == 5 || a == 7) {
+        console.log(`a=${a} is Prime`);
+      } else if (a == 4 || a == 6 || a == 8 || a == 9 || a == 10) {
+        console.log(`a=${a} is Composite`);
+      } else {
+        console.log("Number not in assumed range");
+      }
+    </script>
+  </body>
+</html>

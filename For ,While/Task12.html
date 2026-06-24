@@ -1,0 +1,30 @@
+
+<!-- Sum of squares up to N  
+Task: Compute 12+22+...+N2 using a loop.
+Example: N = 3 → 1 + 4 + 9 = 14
+ -->
+
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    
+    <script>
+        let n = Number(prompt("enter a number"));
+      product = 1
+      sum=0
+      square=1
+      for (n; n>0; n=parseInt(n/10)) {
+        rem=n%10
+        square=rem**2
+        sum=sum+square
+      }
+      console.log(sum);
+    </script>
+ </body>
+ </html>

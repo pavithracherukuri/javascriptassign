@@ -1,0 +1,38 @@
+
+
+<!-- Check Binary Digits  
+Given a number N, check if all digits are either 0 or 1 (binary number check).
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+  
+  
+        let n=Number(prompt("Enter a number"));
+
+       binary=false;
+        for(;n>0;n=parseInt(n/10))
+        {
+           remainder=n%10;
+           if(remainder==0 || remainder==1)
+           {
+              binary=true;
+           }
+
+        }
+        console.log(binary);
+
+
+
+    </script>
+
+</body>
+</html>

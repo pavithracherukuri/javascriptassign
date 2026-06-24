@@ -1,0 +1,21 @@
+<!-- Use logical operators to validate if a number satisfies (num > 50 && num < 100) || (num > 200 && num < 300)-->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let a = Number(prompt("enter a number"));
+
+      if ((a > 50 && a < 100) || (a > 200 && a < 300)) {
+        console.log(`a=${a} is between 50-100 or 200-300`);
+      } else {
+        console.log(`a=${a} is not in given range`);
+      }
+    </script>
+  </body>
+</html>

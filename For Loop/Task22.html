@@ -1,0 +1,36 @@
+<!-- Digit Frequency  
+Given a number N, count how many times a specific digit d appears.
+Let N = 167822865219482 ; d = 2
+Output: 4 -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+
+        //  let n = Number(prompt("Enter a number"));
+         n = 167822865219482
+
+      count=0;
+      d=2;
+    
+      
+      for (; n > 0; n = parseInt(n / 10)) {
+        remainder = n % 10;
+
+        if(remainder==d)
+      {
+        count++;
+      }
+      }
+      console.log(`count=${count}`);
+    </script>
+</body>
+</html>

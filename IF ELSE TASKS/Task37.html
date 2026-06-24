@@ -1,0 +1,22 @@
+<!-- Write a program to check if a number is divisible by both 2 and 3, but not by 5.
+ -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let a = Number(prompt("enter a number"));
+
+      if (a % 2 == 0 && a % 3 == 0 && a % 5 != 0) {
+        console.log(`a=${a} is divisible by 2 and 3 but not by 5`);
+      } else {
+        console.log(`a=${a} does not satisfy the condition`);
+      }
+    </script>
+  </body>
+</html>

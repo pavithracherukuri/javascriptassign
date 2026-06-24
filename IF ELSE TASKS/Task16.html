@@ -1,0 +1,26 @@
+<!-- Write a program to determine if a number is positive and even, positive and odd, or negative.
+ -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let a = Number(prompt("enter a number"));
+
+      if (a > 0) {
+        if (a % 2 == 0) {
+          console.log(`a=${a} is positive and even`);
+        } else {
+          console.log(`a=${a} is positive and odd`);
+        }
+      } else {
+        console.log(`a=${a} is negative`);
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+<!--Use logical operators to verify if (a > b && b > c) or (a < b && b < c) and print “ascending” or “descending”.  -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let a = Number(prompt("enter a number1"));
+      let b = Number(prompt("enter a number2"));
+      let c = Number(prompt("enter a number3"));
+
+      if (a < b && b < c) {
+        console.log(`a=${a},b=${b} and c=${c} are in Ascending`);
+      } else if (a > b && b > c) {
+        console.log(`a=${a},b=${b} and c=${c} are in Descending`);
+      } else {
+        console.log("Neither ascending nor descending");
+      }
+    </script>
+  </body>
+</html>

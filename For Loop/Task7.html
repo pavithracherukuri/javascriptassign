@@ -1,0 +1,23 @@
+<!-- sum of all the numbers in the given numbers 1234-->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let n = Number(prompt("Enter a number"));
+
+      sum = 0;
+      for (; n > 0; n = parseInt(n / 10)) {
+        remainder = n % 10;
+        sum += remainder;
+        console.log(remainder);
+      }
+      console.log(sum);
+    </script>
+  </body>
+</html>

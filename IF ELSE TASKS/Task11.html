@@ -1,0 +1,57 @@
+<!-- Write a program to find the largest of three numbers using if–else ladder. -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let v1 = Number(prompt("enter a number1"));
+      let v2 = Number(prompt("enter a number2"));
+      let v3 = Number(prompt("enter a number3"));
+
+      if (v1 === v2 && v2 === v3) {
+        console.log("All three numbers are equal");
+      } else if (v1 === v2) {
+        if (v1 > v3) {
+          console.log(
+            `v1=${v1} and v2=${v2} are equal and larger than v3=${v3}`,
+          );
+        } else {
+          console.log(
+            `v1=${v1} and v2=${v2} are equal and smaller than v3=${v3}`,
+          );
+        }
+      } else if (v1 === v3) {
+        if (v1 > v2) {
+          console.log(
+            `v1=${v1} and v3=${v3} are equal and larger than v2=${v2}`,
+          );
+        } else {
+          console.log(
+            `v1=${v1} and v3=${v3} are equal and smaller than v2=${v2} `,
+          );
+        }
+      } else if (v2 === v3) {
+        if (v3 > v1) {
+          console.log(
+            `v2=${v2} and v3=${v3} are equal and larger than v1=${v1}`,
+          );
+        } else {
+          console.log(
+            `v2=${v2} and v3=${v3} are equal and smaller than v1=${v1}`,
+          );
+        }
+      } else if (v1 > v2 && v1 > v3) {
+        console.log(`v1=${v1} is largest`);
+      } else if (v2 > v1 && v2 > v3) {
+        console.log(`v2=${v2} is largest`);
+      } else {
+        console.log(`v3=${v3} is largest`);
+      }
+    </script>
+  </body>
+</html>

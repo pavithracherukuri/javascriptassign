@@ -1,0 +1,39 @@
+<!-- Write a program using if–else ladder to simulate a simple calculator (only +, -, *, /, %). -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let a = Number(prompt("enter a number1"));
+      let b = Number(prompt("enter a number2"));
+      let op = prompt("Enter operator (+, -, *, /, %)");
+
+      if (op == "+") {
+        console.log(`Result=${a + b}`);
+      } else if (op == "-") {
+        console.log(`Result=${a - b}`);
+      } else if (op == "*") {
+        console.log(`Result=${a * b}`);
+      } else if (op == "/") {
+        if (b == 0) {
+          console.log("Division by zero is not allowed");
+        } else {
+          console.log(`Result=${a / b}`);
+        }
+      } else if (op == "%") {
+        if (b == 0) {
+          console.log("Division by zero is not allowed");
+        } else {
+          console.log(`Result=${a % b}`);
+        }
+      } else {
+        console.log("Invalid operator");
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+<!-- Find the largest digit in a number  
+Task: Given a positive integer, find the maximum digit (0–9) it contains.
+Example: N = 58249 → 9
+ -->
+
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    
+    <script>
+        let n = Number(prompt("enter a number"));
+      largest=0
+      for(n;n>0;n=parseInt(n/10)) {
+        rem=n%10
+        if(rem>largest)
+      {
+        largest=rem
+      }
+      }
+      console.log(largest);
+    </script>
+ </body>
+ </html>

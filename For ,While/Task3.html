@@ -1,0 +1,28 @@
+<!-- Sum of odd numbers up to N  
+Task: Given N, sum all odd integers from 1 to N.
+Example: N = 7 → 1 + 3 + 5 + 7 = 16 -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        let n = Number(prompt("enter a number"));
+      sum = 0;
+      for (i = 1; i <= n; i++) {
+        if (i % 2 != 0) {
+          sum = sum + i;
+        }
+      }
+      console.log(sum);
+    </script>
+</body>
+</html>

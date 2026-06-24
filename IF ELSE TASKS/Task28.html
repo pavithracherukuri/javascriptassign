@@ -1,0 +1,29 @@
+<!-- Use nested if–else to determine if a number is divisible by both 2 and 5, only 2, only 5, or neither. -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let a = Number(prompt("enter a number"));
+
+      if (a % 2 == 0) {
+        if (a % 5 == 0) {
+          console.log(`a=${a} is divisble by 2 and 5`);
+        } else {
+          console.log(`a=${a} is divisble by  2`);
+        }
+      } else {
+        if (a % 5 == 0) {
+          console.log(`a=${a} is divisble by 5`);
+        } else {
+          console.log(`a=${a} is not  divisble by 2 and 5`);
+        }
+      }
+    </script>
+  </body>
+</html>
