@@ -1,21 +1,31 @@
 <!--Use nested if–else to determine if a number is perfect square or not (without Math functions).
   -->
 
-
-  <!DOCTYPE html>
-  <html lang="en">
+<!doctype html>
+<html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
   </head>
   <body>
-    
-
     <script>
-        let a=Number(prompt("enter a number1"));
-    
+      let a = Number(prompt("enter a number1"));
 
+      binary = false;
+      for (i = 0; i <= a; i++) {
+        if (a == i ** 2) {
+          binary = true;
+          break;
+        }
+      }
+
+      if (binary == true) {
+        console.log(`${a} is perfect square number`);
+      }
+      else{
+        console.log(`${a} is not perfect square number`);
+      }
     </script>
   </body>
-  </html>
+</html>

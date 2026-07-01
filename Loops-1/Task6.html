@@ -1,0 +1,35 @@
+<!-- 6. Given an array arr containing numbers and/or strings, return a new array that contains each element from arr only once, keeping the first occurrence and preserving original order. 
+	Example: 
+	Input: arr = [2, "a", 2, "b", "a", 3] 
+	Output: [2, "a", "b", 3]  -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let a = [2, "a", 2, "b", "a", 3];
+      let b = [];
+
+      for (i = 0; i < a.length; i++) {
+        let isPresent = false;
+        for (j = 0; j < b.length; j++) {
+          if (a[i]== b[j]) {
+            // b.push(a[i]);
+            isPresent = true;
+            break;
+          }
+        }
+
+        if (isPresent == false) {
+          b.push(a[i]);
+        }
+      }
+      console.log(b);
+    </script>
+  </body>
+</html>

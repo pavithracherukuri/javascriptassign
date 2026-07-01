@@ -1,16 +1,27 @@
-
 <!--Write a program to compare two expressions and print which one has higher precedence-->
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<body>
-    
+  </head>
+  <body>
+    <script>
+      let exp1 = 10 + 5 * 2;
+      let exp2 = (10 + 5) * 2;
 
+      console.log(`Expression 1 =${exp1}`);
+      console.log(`Expression 2 =${exp2}`);
 
-</body>
+      if (exp1 > exp2) {
+        console.log("Expression 1 has the greater value");
+      } else if (exp2 > exp1) {
+        console.log("Expression 2 has the greater value");
+      } else {
+        console.log("Both expressions have the same value");
+      }
+    </script>
+  </body>
 </html>

@@ -1,0 +1,35 @@
+<!-- 3. Determine whether a non‑negative integer n is a palindrome in decimal form using only numeric operations and loops (no string conversion). 
+	Note: palindrome means reversing the given number is also the same as the given number.
+	Example: 
+	Input: n = 1221 
+	Output: true 
+ -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let n = Number(prompt(`Enter a number`));
+      let x=n;
+      let reverse=0;
+
+      for (n; n > 0; n = parseInt(n / 10)) {
+        let rem=n%10;
+        reverse=reverse*10+ rem;
+      }
+      if(reverse==x)
+      {
+        console.log(`palindrome number`);
+      }
+
+      else{
+        console.log(`not palindrome`);
+      }
+    </script>
+  </body>
+</html>

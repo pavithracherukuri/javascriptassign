@@ -1,0 +1,29 @@
+<!-- 4. Compute the nth Fibonacci number (0‑indexed: F(0)=0, F(1)=1) using an iterative loop and numeric variables only. [Indexed : 0,1]
+	Fibonacci  : sum of previous two numbers is the current number: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55 
+	Example: 
+	Input: n = 10 
+	Output: 55  -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let a = 0;
+      let b = 1;
+      let c;
+     
+      for (i = 0; i < 9; i++) {
+        c = a + b;
+
+        a = b;
+        b = c;
+      }
+      console.log(c);
+    </script>
+  </body>
+</html>

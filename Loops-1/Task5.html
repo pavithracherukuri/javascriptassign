@@ -1,0 +1,30 @@
+<!-- 5. Given positive integers N and k, compute the sum of all positive multiples of k that are ≤ N using loops and arithmetic only. 
+	Example: 
+	Input: N = 20, k = 3 
+	Output: 63 (3 + 6 + 9 + 12 + 15 + 18 = 63) -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let n = 20;
+      let k = 3;
+      let sum = 0;
+
+      for (let i = 1; i < n; i++) {
+        if (i * k > n) {
+          break;
+        }
+
+        sum = sum + i * k;
+      }
+
+      console.log(sum);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+<!-- 1. Given a non‑negative integer n, compute the sum of its decimal digits using numeric operations and loops only. 
+	Example: 
+	Input: n = 4729 
+	Output: 22 
+ -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let n = Number(prompt(`Enter a nmber`));
+      let sum = 0;
+      for (n; n > 0; n = parseInt(n / 10)) {
+        sum += n % 10;
+      }
+      console.log(sum);
+    </script>
+  </body>
+</html>

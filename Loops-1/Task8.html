@@ -1,0 +1,44 @@
+<!-- 
+ 8. Given a mixed array arr containing numbers and strings, rearrange arr so that all numbers come before all strings, while preserving the relative order among numbers and among strings (stable partition). Do this using only arrays, loops, and primitive variables. 
+	Example: 
+	Input: arr = ["x", 3, "y", 1, 2, "z"] 
+	Output: [3, 1, 2, "x", "y", "z"] 
+
+ -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let a = ["x", 3, "y", 1, 2, "z"];
+
+      let b = [];
+      let c = [];
+
+      for (let i = 0; i < a.length; i++) {
+        if (typeof a[i] == "number") {
+          b.push(a[i]);
+        } else {
+          c.push(a[i]);
+        }
+      }
+
+      a = [];
+
+      for (let i = 0; i < b.length; i++) {
+        a.push(b[i]);
+      }
+
+      for (let i = 0; i < c.length; i++) {
+        a.push(c[i]);
+      }
+
+      console.log(a);
+    </script>
+  </body>
+</html>
